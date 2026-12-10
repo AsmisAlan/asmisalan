@@ -16,13 +16,7 @@ export const DATA: Resume = {
 
 I'm a self-learner, always exploring what comes next in technology and sharing what I learn.
 
-Since May 2026, I've served as Engineering Department Board Chair and Director of AI at ITsynch. I'm bringing engineering under one strategy and putting AI to work in our products and in our own processes.
-
-I started at ITsynch in 2018 as a developer and have since worked on almost every application we build, from writing code to implementing systems aboard our clients' ships. Along the way, I led the modernization of the ITsynch Suite and the development of DataSync, which replicates product data between ship and shore and now runs across multiple cruise companies.
-
-I'm also the founder of Neops. In October 2026, Grupo Bolzán began rolling out Neops across its business units to centralize information, build data lakes, and develop AI agents for operational work.
-
-If you work in engineering or AI, or need technology solutions for maritime operations, let's connect.`,
+Since May 2026, I've served as Engineering Department Board Chair and Director of AI at ITsynch. I'm bringing engineering under one strategy and putting AI to work in our products and in our own processes.`,
   skills: [
     "TypeScript",
     "JavaScript",
@@ -266,11 +260,40 @@ If you work in engineering or AI, or need technology solutions for maritime oper
   ],
   experience: [
     {
+      title: "Engineering Department Board Chair and Director of AI at ITsynch",
+      dates: "May 2026 - Present",
+      location: "Remote",
+      description:
+        "I bring engineering under one strategy and lead the use of AI in our products and internal processes.",
+      image: `${basePath}/itsynch.png`,
+      links: [
+        {
+          title: "ITsynch",
+          href: "https://itsynch.com/",
+          icon: Icons.globe({}),
+        },
+      ],
+    },
+    {
+      title: "Founder of Neops",
+      dates: "Present",
+      location: "Argentina",
+      description:
+        "I founded Neops to help teams bring operational data together and put AI to work. In October 2026, Grupo Bolzán began rolling out Neops across its business units to centralize information, build data lakes, and develop AI agents for operational work.",
+      links: [
+        {
+          title: "Grupo Bolzán case studies",
+          href: "/blog",
+          icon: Icons.globe({}),
+        },
+      ],
+    },
+    {
       title: "Suite 3.0: Project Manager and Technical Lead",
       dates: "2022 - Present",
       location: "Remote",
       description:
-        "I am currently leading 4 teams on a large-scale project called Suite 3.0. This project represents a cutting-edge technology that consolidates the company's applications, common services, and a comprehensive set of libraries known as the framework, all within a single repository. Suite 3.0 is the most ambitious project in the company's history, not only in terms of its scope and complexity but also in its goal of modernizing and streamlining our entire technology stack to enhance scalability and efficiency.",
+        "I led the modernization of the ITsynch Suite, coordinating four teams as we brought applications, shared services, and framework libraries into one codebase and moved to .NET Core and Angular.",
       image: `${basePath}/itsynch.png`,
       links: [
         {
@@ -300,7 +323,7 @@ If you work in engineering or AI, or need technology solutions for maritime oper
       dates: "2022 - Present",
       location: "Remote",
       description:
-        "I traveled to various countries to implement the systems developed and to guide trainings for all the departments involved on the cruise ships.",
+        "I traveled to install and configure the software aboard clients' cruise ships and train the departments that use it.",
       image: `${basePath}/itsynch.png`,
       links: [
         {
@@ -333,7 +356,7 @@ If you work in engineering or AI, or need technology solutions for maritime oper
       dates: "2022",
       location: "Remote",
       description:
-        "I led a team of 4 engineers to develop a tool for managing distributed databases from multiple applications with poor network connection systems. We used TDD, .NET Core 5, EFCore, GQL, and Scrum methodologies to deliver the project successfully, without any issues. Today, this tool is a standard in the company and has been implemented across multiple cruise companies, running smoothly without issues.",
+        "I led four engineers in building DataSync, which keeps product data in sync between ship and shore even when connectivity is intermittent. DataSync now runs across multiple cruise companies.",
       image: `${basePath}/itsynch.png`,
       links: [
         {
@@ -344,11 +367,11 @@ If you work in engineering or AI, or need technology solutions for maritime oper
       ],
     },
     {
-      title: "Software Engineer & Architect at ITsynch",
-      dates: "2018 - Present",
+      title: "From developer to technical lead at ITsynch",
+      dates: "2018 - May 2026",
       location: "Remote",
       description:
-        "I have been involved in migrating ITsynch's technology stack from .NET Framework to .NET Core, and from AngularJS to Angular, working with technologies like HotChocolate, MassTransit, EFCore, XUnit, and more.",
+        "I joined ITsynch as a developer in 2018 and worked on nearly every application we build, from writing code to implementing systems aboard clients' ships.",
       image: `${basePath}/itsynch.png`,
       links: [
         {
