@@ -190,11 +190,10 @@ export function generateResumePDF(resume: Resume): void {
     doc.setFontSize(9);
     doc.setFont("helvetica", "normal");
     doc.setTextColor(100, 100, 100);
+    const period = work.start ? `${work.start} - ${work.end}` : work.end;
     currentYRight = addText(
       doc,
-      work.location
-        ? `${work.start} - ${work.end} | ${work.location}`
-        : `${work.start} - ${work.end}`,
+      work.location ? `${period} | ${work.location}` : period,
       rightPanelX,
       currentYRight,
       {

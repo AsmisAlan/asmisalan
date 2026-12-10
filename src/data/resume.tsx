@@ -11,12 +11,18 @@ export const DATA: Resume = {
   location: "Concepción del Uruguay, Entre Ríos, Argentina",
   locationLink: "https://www.google.com/maps/place/Concepción+del+Uruguay",
   description:
-    "Software Engineer, Product Owner, Technical Trainer, and AI Enthusiast. I love challenges and always give my best to address them.",
-  summary: `With over 6 years of experience, I’ve led a team of 15+ people to develop 70+ microservices, microfrontends, and PWA apps, all within a monorepository with CI/CD pipelines.
+    "Engineering Department Board Chair and Director of AI at ITsynch. Founder of Neops.",
+  summary: `I'm a software engineer, an AI enthusiast, and a lover of challenges. I enjoy figuring out tough problems with a team. Two heads are better than one, and with AI, a team can go further than ever.
 
-I’ve led and implemented distributed systems across the globe, collaborating with diverse teams to ensure seamless deployment in various cruise companies worldwide.
+I'm a self-learner, always exploring what comes next in technology and sharing what I learn.
 
-As an autodidact and entrepreneur, I also build independent tools and apps, including sales platforms, event systems, and AI-driven solutions.`,
+Since May 2026, I've served as Engineering Department Board Chair and Director of AI at ITsynch. I'm bringing engineering under one strategy and putting AI to work in our products and in our own processes.
+
+I started at ITsynch in 2018 as a developer and have since worked on almost every application we build, from writing code to implementing systems aboard our clients' ships. Along the way, I led the modernization of the ITsynch Suite and the development of DataSync, which replicates product data between ship and shore and now runs across multiple cruise companies.
+
+I'm also the founder of Neops. In October 2026, Grupo Bolzán began rolling out Neops across its business units to centralize information, build data lakes, and develop AI agents for operational work.
+
+If you work in engineering or AI, or need technology solutions for maritime operations, let's connect.`,
   skills: [
     "TypeScript",
     "JavaScript",
@@ -75,12 +81,36 @@ As an autodidact and entrepreneur, I also build independent tools and apps, incl
       href: "https://itsynch.com",
       badges: [],
       location: "Remote",
+      title: "Engineering Department Board Chair and Director of AI",
+      logoUrl: `${basePath}/itsynch.png`,
+      start: "May 2026",
+      end: "Present",
+      description:
+        "Bringing engineering under one strategy and putting AI to work in our products and internal processes.",
+    },
+    {
+      company: "Neops",
+      href: "https://neops.ai/",
+      badges: [],
+      location: "Argentina",
+      title: "Founder",
+      logoUrl: "",
+      start: "",
+      end: "Present",
+      description:
+        "Building shared data foundations and AI agents for operational work. Grupo Bolzán began rolling out Neops across its business units in October 2026.",
+    },
+    {
+      company: "ITsynch",
+      href: "https://itsynch.com",
+      badges: [],
+      location: "Remote",
       title: "Software Engineer, Technical Lead, Project Manager, Trainer",
       logoUrl: `${basePath}/itsynch.png`,
       start: "2018",
-      end: "Present",
+      end: "May 2026",
       description:
-        "Leading the company's 'framework' project, migrating technologies from .NET Framework to .NET Core and from AngularJS to Angular. Conducting technical interviews and teaching Angular.",
+        "Started as a developer and worked across applications and shipboard implementations. Led the modernization of the ITsynch Suite and the development of DataSync for ship-to-shore replication.",
     },
     {
       company: "Nexos",
@@ -109,7 +139,7 @@ As an autodidact and entrepreneur, I also build independent tools and apps, incl
   ],
   education: [
     {
-      school: "Autonomous University of Entre Ríos",
+      school: "Universidad Autónoma de Entre Ríos (UADER)",
       href: "https://uader.edu.ar",
       degree: "Bachelor's Degree in Information Systems",
       logoUrl: `${basePath}/uader.png`,
@@ -117,7 +147,7 @@ As an autodidact and entrepreneur, I also build independent tools and apps, incl
       end: "Present",
     },
     {
-      school: "Autonomous University of Entre Ríos",
+      school: "Universidad Autónoma de Entre Ríos (UADER)",
       href: "https://uader.edu.ar",
       degree: "Analyst in Information Systems",
       logoUrl: `${basePath}/uader.png`,
