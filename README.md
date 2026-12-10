@@ -12,7 +12,7 @@ Since May 2026, I've served as Engineering Department Board Chair and Director o
 
 - **ITsynch, 2018 onward:** I started as a developer and worked across the product suite, from writing code to implementing systems aboard clients' ships. I led the modernization of the ITsynch Suite and the development of DataSync, which replicates product data between ships and shore and now runs across multiple cruise companies.
 - **ITsynch, May 2026 onward:** I became Engineering Department Board Chair and Director of AI, bringing engineering under one strategy and putting AI to work in products and internal processes.
-- **Neops:** I founded Neops. In October 2026, Grupo Bolzán began rolling it out across its business units to bring operational data together, build data lakes, and develop AI agents.
+- **[Neops](https://neops.ai/), 2024 onward:** I founded Neops, originally Nexos. In October 2026, Grupo Bolzán began rolling it out across its business units to bring operational data together, build data lakes, and develop AI agents.
 
 ## Grupo Bolzán case studies
 

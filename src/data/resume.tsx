@@ -88,11 +88,11 @@ Since May 2026, I've served as Engineering Department Board Chair and Director o
       badges: [],
       location: "Argentina",
       title: "Founder",
-      logoUrl: "",
-      start: "",
+      logoUrl: `${basePath}/neops.png`,
+      start: "2024",
       end: "Present",
       description:
-        "Building shared data foundations and AI agents for operational work. Grupo Bolzán began rolling out Neops across its business units in October 2026.",
+        "Founded Neops, formerly Nexos, to bring operational data and AI agents into the same platform. Grupo Bolzán began rolling out Neops across its business units in October 2026.",
     },
     {
       company: "ITsynch",
@@ -105,18 +105,6 @@ Since May 2026, I've served as Engineering Department Board Chair and Director o
       end: "May 2026",
       description:
         "Started as a developer and worked across applications and shipboard implementations. Led the modernization of the ITsynch Suite and the development of DataSync for ship-to-shore replication.",
-    },
-    {
-      company: "Nexos",
-      href: "https://nexosdi.com",
-      badges: [],
-      location: "Argentina",
-      title: "Founder",
-      logoUrl: `${basePath}/nexos.png`,
-      start: "2024",
-      end: "present",
-      description:
-        "Nexos is a platform that connects multiple AI systems in one runtime, this project also include a agent platform for managing the AI systems.",
     },
     {
       company: "GrowApps",
@@ -276,11 +264,17 @@ Since May 2026, I've served as Engineering Department Board Chair and Director o
     },
     {
       title: "Founder of Neops",
-      dates: "Present",
+      dates: "2024 - Present",
       location: "Argentina",
       description:
-        "I founded Neops to help teams bring operational data together and put AI to work. In October 2026, Grupo Bolzán began rolling out Neops across its business units to centralize information, build data lakes, and develop AI agents for operational work.",
+        "I founded Neops, originally Nexos, to help teams bring operational data together and put AI to work. In October 2026, Grupo Bolzán began rolling out Neops across its business units to centralize information, build data lakes, and develop AI agents for operational work.",
+      image: `${basePath}/neops.png`,
       links: [
+        {
+          title: "Neops AI",
+          href: "https://neops.ai/",
+          icon: Icons.globe({}),
+        },
         {
           title: "Grupo Bolzán case studies",
           href: "/blog",
