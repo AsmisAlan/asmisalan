@@ -184,10 +184,8 @@ export default function Page() {
                     My Journey
                   </h2>
                   <p className="text-muted-foreground md:text-xl/relaxed lg:text-base/relaxed xl:text-xl/relaxed">
-                    Over the years, I’ve taken on the responsibility of driving
-                    high-scale technology transformations, managing development
-                    teams, and delivering advanced software solutions. Find
-                    bellow part of my journey.
+                    From writing software and implementing it aboard ships to
+                    leading engineering teams and founding Neops.
                   </p>
                 </div>
               </div>
