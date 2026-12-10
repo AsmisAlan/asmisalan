@@ -1,12 +1,27 @@
 # Hi! I'm Alan Asmis 👋
 
-I’m a Software Engineer, Product Owner, and Technical Trainer passionate about building solutions, teaching, and leading teams. With over 8 years of experience, I’ve led and contributed to a wide range of projects and technologies, including .NET Core, Angular, node, and AI technologies. From maintaining legacy monolithic systems to managing a team of 15+ developers, I’ve driven the development of 70+ microservices, microfrontends, PWA apps, and native applications—all within a monorepository with CI/CD pipelines.
+## About me
 
-My expertise is rooted in distributed systems, particularly in the cruise industry, where data consolidation happens intermittently. I’ve led and implemented these systems across the globe, collaborating with diverse teams to ensure seamless deployment in various cruise companies worldwide.
+I'm a software engineer, an AI enthusiast, and a lover of challenges. I enjoy figuring out tough problems with a team. Two heads are better than one, and with AI, a team can go further than ever.
 
-As an autodidact and entrepreneur at heart, I spend my free time developing independent tools and apps, including sales platforms, large event ticket systems with distributed devices, and AI-driven solutions.
+I'm a self-learner, always exploring what comes next in technology and sharing what I learn.
 
-I thrive on challenges and always give my best to tackle them. Whether leading or collaborating, I enjoy teaching, sharing tools, and continuously learning, all while striving to deliver top-quality results and help others grow.
+Since May 2026, I've served as Engineering Department Board Chair and Director of AI at ITsynch. I'm bringing engineering under one strategy and putting AI to work in our products and in our own processes.
+
+I started at ITsynch in 2018 as a developer and have since worked on almost every application we build, from writing code to implementing systems aboard our clients' ships. Along the way, I led the modernization of the ITsynch Suite and the development of DataSync, which replicates product data between ship and shore and now runs across multiple cruise companies.
+
+I'm also the founder of Neops. In October 2026, Grupo Bolzán began rolling out Neops across its business units to centralize information, build data lakes, and develop AI agents for operational work.
+
+If you work in engineering or AI, or need technology solutions for maritime operations, let's connect.
+
+## Grupo Bolzán case studies
+
+- [Huevo Feliz: Connecting farm production and sales](content/huevo-feliz-farm-production-and-sales.mdx)
+- [BioNogoyá: Traceable daily reports for biodiesel operations](content/bionogoya-traceable-biodiesel-reports.mdx)
+- [Acopio Bolzán: Following grain from intake to settlement](content/acopio-bolzan-grain-intake-to-settlement.mdx)
+- [Agro Bolzán: A clearer view of field and campaign costs](content/agro-bolzan-field-campaign-costs.mdx)
+- [Ganadería Bolzán: Understanding feed use and weight gain](content/ganaderia-bolzan-feed-and-weight-gain.mdx)
+- [Glycopharma: Connecting glycerin production and contract records](content/glycopharma-glycerin-production-and-contracts.mdx)
 
 ## Contact
 

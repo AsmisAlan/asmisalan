@@ -5,10 +5,12 @@ import { ProjectCard } from "@/components/project-card";
 import { ResumeCard } from "@/components/resume-card";
 import { Badge } from "@/components/ui/badge";
 import { DATA } from "@/data/resume";
+import Image from "next/image";
 import Link from "next/link";
 import Markdown from "react-markdown";
 
 const BLUR_FADE_DELAY = 0.04;
+const basePath = process.env.NEXT_PUBLIC_BASE_PATH || "";
 
 export default function Page() {
   return (
@@ -30,7 +32,14 @@ export default function Page() {
               />
             </div>
             <BlurFade delay={BLUR_FADE_DELAY}>
-              <div className="dark:bg-dark-avatar bg-light-avatar rounded-full w-[100px] h-[100px] border bg-repeat-round transition-all duration-600"></div>
+              <Image
+                src={`${basePath}/alan-portrait.png`}
+                alt="Portrait of Alan Asmis"
+                width={100}
+                height={100}
+                unoptimized
+                className="size-[100px] rounded-full border object-cover"
+              />
             </BlurFade>
           </div>
         </div>
@@ -52,18 +61,18 @@ export default function Page() {
           </BlurFade>
           {DATA.work.map((work, id) => (
             <BlurFade
-              key={work.company}
+              key={`${work.company}-${work.start}`}
               delay={BLUR_FADE_DELAY * 6 + id * 0.05}
             >
               <ResumeCard
-                key={work.company}
+                key={`${work.company}-${work.start}`}
                 logoUrl={work.logoUrl}
                 altText={work.company}
                 title={work.company}
                 subtitle={work.title}
                 href={work.href}
                 badges={work.badges}
-                period={`${work.start} - ${work.end ?? "Present"}`}
+                period={work.start ? `${work.start} - ${work.end}` : work.end}
                 description={work.description}
               />
             </BlurFade>
